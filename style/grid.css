@@ -1,0 +1,32 @@
+.container {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: repeat(3, 200px), 50px, 50px;
+}
+.box {
+  background-color: gray;
+  padding: 10px;
+  border-radius: 5px;
+}
+#sidebar {
+  background-color: gray;
+  grid-row: span 5;
+}
+.footer {
+  grid-column: span 3;
+}
+
+@media screen and (max-width: 576px) {
+  .container {
+    display: grid;
+    gap: 3px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  #sidebar, .footer, .box {
+  width: 50%;
+  grid-column: span 1;
+  grid-row: span 1;
+  width: 50%;
+}
+}
